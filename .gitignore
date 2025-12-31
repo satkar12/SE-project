@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Flask
+instance/
+.env
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Datasets / Models
+*.csv
+*.pkl
+*.h5
+*.npz
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db

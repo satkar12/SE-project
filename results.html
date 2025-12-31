@@ -1,0 +1,13 @@
+<h1>Recommended Movies</h1>
+<ul id="list"></ul>
+
+<script>
+    const results = JSON.parse(localStorage.getItem("results"));
+    const ul = document.getElementById("list");
+
+    results.forEach(movie => {
+        const li = document.createElement("li");
+        li.textContent = movie;
+        ul.appendChild(li);
+    });
+</script>
